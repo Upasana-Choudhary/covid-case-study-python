@@ -28,7 +28,7 @@ The objective is to understand trends, country-level comparisons, and peak case 
 - Visualized peak outbreak periods
 
 ## 📂 Dataset
-Public COVID-19 dataset
+Public COVID-19 dataset link - covid_19_dataset.xlsx
 
 ## 🚀 Conclusion
 This case study demonstrates practical use of pandas for real-world time-series data analysis.
